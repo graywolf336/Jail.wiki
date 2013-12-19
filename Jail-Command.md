@@ -7,12 +7,12 @@
 * **Usage**: ``/jail [-p name] (-t time) (-j JailName) (-c CellName) (-m Muted) (-r A reason for jailing)``
 
 ## Arguments
-* **-p**: The player's name being jailing.
-* **-t**: The time in minutes for how long the player will be jailed.
-* **-j**: The name of the jail.
-* **-c**: The name of the cell to send them to.
-* **-m**: If included, makes the player muted.
-* **-r**: The reason for jailing a player. This no longer needs quotes for a longer reason.
+* ``-p``: The player's name being jailing.
+* ``-t``: The time in minutes for how long the player will be jailed.
+* ``-j``: The name of the jail.
+* ``-c``: The name of the cell to send them to.
+* ``-m``: If included, makes the player muted.
+* ``-r``: The reason for jailing a player. This no longer needs quotes for a longer reason.
 
 Any of the arguments/parameters can be mixed and the order doesn't matter, including the reason since the plugin takes what goes after the -r until it finds another argument.
 
