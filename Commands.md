@@ -1,4 +1,4 @@
-* [[/Jail]]
+* [[/Jail|Jail-Command]]
 * [[/JailCreate]]
 * [[/JailListCells]]
 * [[/JailList]]
