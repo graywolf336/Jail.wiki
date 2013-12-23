@@ -16,16 +16,23 @@ The configuration has changed drastically in Jail 3.0, if it doesn't automatical
 
 ## jailing *section*
 
+### during
+* `jailing.during.countDownTimeWhileOffline: false` whether prisoner's time should go down while they're offline
+* `jailing.during.ignoreSleeping: true` true/false if you want the sleeping state of prisoners to be ignored
+* `jailing.during.openChest: true` true/false if the prisoner should be able to open their inventory during their sentence
+
 ### jail
 * `jailing.jail.automaticMute: true` sets whether the player is automatically muted when jailed
-* `jailing.jail.countDownTimeWhileOffline: false` whether prisoner's time should go down while they're offline
+* `jailing.jail.broadcastJailing: false` true/false whether the jailing should be broadcasted to the whole server
+* `jailing.jail.commands: []` list of commands which are executed when a player is jailed
 * `jailing.jail.defaultJail: nearest` the name of the default jail when no jail is specified, nearest tells the plugin to search for the closest one to the jailer
 * `jailing.jail.defaultTime: 30m` the default [[jail time]] when no time is specified
 * `jailing.jail.deleteInventory: false` true/false if you want their inventory deleted upon being jailed
-* `jailing.jail.ignoreSleeping: true` true/false if you want the sleeping state of prisoners to be ignored
 * `jailing.jail.logToConsole: true` true/false if we should jail each logging to the console
 * `jailing.jail.logToProfile: false` true/false if we should log the jailing to the player's profile, see [[prisoner profile]]
+* `jailing.jail.storeInventory: true` true/false if the plugin should store the prisoner's inventory before they are jailed so it is restored later
 
 ### release
 * `jailing.release.backToPreviousPosition: false` true/false if we should send the prisoner back to where they was when they were jailed
+* `jailing.release.commands: []` list of commands to execute when a player is released
 * `jailing.release.teleport: true` true/false if we should teleport the player out when they are released
