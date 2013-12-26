@@ -35,4 +35,5 @@ The configuration has changed drastically in Jail 3.0, if it doesn't automatical
 ### release
 * `jailing.release.backToPreviousPosition: false` true/false if we should send the prisoner back to where they was when they were jailed
 * `jailing.release.commands: []` list of commands to execute when a player is released
+* `jailing.release.restorePreviousGameMode: false` true/false if we should restore their previous GameMode
 * `jailing.release.teleport: true` true/false if we should teleport the player out when they are released
