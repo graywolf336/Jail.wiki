@@ -28,6 +28,7 @@ The configuration has changed drastically in Jail 3.0, if it doesn't automatical
 * `jailing.jail.defaultJail: nearest` the name of the default jail when no jail is specified, nearest tells the plugin to search for the closest one to the jailer
 * `jailing.jail.defaultTime: 30m` the default [[jail time]] when no time is specified
 * `jailing.jail.deleteInventory: false` true/false if you want their inventory deleted upon being jailed
+* `jailing.jail.gameMode: adventure` survival/adventure/creative, depending on what you want their gamemode to be in the jails
 * `jailing.jail.logToConsole: true` true/false if we should jail each logging to the console
 * `jailing.jail.logToProfile: false` true/false if we should log the jailing to the player's profile, see [[prisoner profile]]
 * `jailing.jail.storeInventory: true` true/false if the plugin should store the prisoner's inventory before they are jailed so it is restored later
