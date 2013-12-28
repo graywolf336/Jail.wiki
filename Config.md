@@ -18,6 +18,8 @@ The configuration has changed drastically in Jail 3.0, if it doesn't automatical
 
 ### during
 * `jailing.during.countDownTimeWhileOffline: false` whether prisoner's time should go down while they're offline
+* `jailing.during.maxFoodLevel: 20` the max food level a prisoner should have while in jail
+* `jailing.during.minFoodLevel: 20` the min food level a prisoner should have while in jail
 * `jailing.during.ignoreSleeping: true` true/false if you want the sleeping state of prisoners to be ignored
 * `jailing.during.openChest: true` true/false if the prisoner should be able to open their inventory during their sentence
 
