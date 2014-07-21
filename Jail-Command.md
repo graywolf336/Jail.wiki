@@ -16,7 +16,7 @@
 
 Any of the arguments/parameters can be mixed and the order doesn't matter, including the reason since the plugin takes what goes after the -r until it finds another argument.
 
-## Example2
+## Examples
 ### First Example
 ``/jail graywolf336 -t 30 -j cloud -c cell_01 -m -r For griefing the owner and being a bad guy``
 
