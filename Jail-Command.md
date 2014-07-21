@@ -16,7 +16,13 @@
 
 Any of the arguments/parameters can be mixed and the order doesn't matter, including the reason since the plugin takes what goes after the -r until it finds another argument.
 
-## Example
+## Example2
+### First Example
 ``/jail graywolf336 -t 30 -j cloud -c cell_01 -m -r For griefing the owner and being a bad guy``
 
 This command will jail the player graywolf336 for 30 minutes in the jail named cloud and put him in the cell named cell_01 for the reason "For griefing the owner and being a bad guy" and will be muted while doing his time.
+
+### Second Example
+``/jail kazeen -t 30d -j leavenworth -m -r Griefing other people's property``
+
+This command will jail the player kazeen for 30 days in the jail named leavenworth with the reason of "Griefing other people's property" and will be muted while doing their time.
