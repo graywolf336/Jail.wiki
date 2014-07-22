@@ -1,2 +1,7 @@
+### Quick Links
 * [Report a Bug](https://github.com/graywolf336/Jail/issues/new)
-* [[Commands]]
+* [[API|api]]
+
+### [[Commands]]
+* [[Jail Command|Jail-Command]]
+* [[Jail Time|Jail-Time]]
