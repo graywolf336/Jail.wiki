@@ -1,0 +1,1 @@
+[Report a Bug](https://github.com/graywolf336/Jail/issues/new) **|** [[Configuration|Config]] **|** [[Jail Command|Jail-Command]] **|** [[Time Formatting|time-format]] **|** [Dev Builds](http://ci.graywolf336.com/job/Jail/) [![Build Status](http://ci.graywolf336.com/job/Jail/badge/icon)](http://ci.graywolf336.com/job/Jail/)
