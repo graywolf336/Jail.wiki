@@ -1,1 +1,0 @@
-command: /jail cc [jailname] (cellname)
