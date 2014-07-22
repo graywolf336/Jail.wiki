@@ -23,6 +23,7 @@ Jail 3.0 is a complete rewrite of the plugin with the purpose of making it more 
 * Messages support a few variables
 * [[Prisoner clothing|prisoner clothing]]
 * Resisting arrest when using [[jail sticks|jail stick]]
+* Set player's gamemode to a special one while in jail
 * Scoreboard configurable
 
 ## Quick Links
