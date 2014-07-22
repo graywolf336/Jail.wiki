@@ -1,10 +1,10 @@
 ## Command Information
-* **Max arguments**: ``n/a``
-* **Min arguments**: ``1``
-* **Needs a player**: ``false``
-* **Command**: ``/jail``, ``/j``
-* **Permission needed**: ``jail.command.jail``
-* **Usage**: ``/jail [name] (-t time) (-j JailName) (-c CellName) (-m Muted) (-r A reason for jailing)``
+* Max arguments: ``n/a``
+* Min arguments: ``1``
+* Needs a player: ``false``
+* Command: ``/jail``, ``/j``
+* Permission needed: ``jail.command.jail``
+* Usage: ``/jail [name] (-t time) (-j JailName) (-c CellName) (-m Muted) (-r A reason for jailing)``
 
 ## Arguments
 * ``name``: The player's name being jailing.
