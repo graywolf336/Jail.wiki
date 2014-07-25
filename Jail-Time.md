@@ -4,13 +4,13 @@
 * **Needs a player**: `false`
 * **Command**: `/jail time`, `/jail t`, `/j time`, `/j t`
 * **Permission needed**: `jail.command.jailtime`
-* **Usage**: `/jail time [add|remove|show] [player] <time>`
+* **Usage**: `/jail time [add|remove|show] [name] <time>`
 
 ## Arguments
 * `add`: For adding time to a player
 * `remove`: Removing time from a player
 * `show`: For showing how much time a player has left
-* `player`: The player's last known name we are interacting with
+* `name`: The player's last known name we are interacting with
 * `time`: Amount of time to be adding or removing, in jail's usage [[time format]]
 
 ## Examples
