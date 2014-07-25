@@ -11,3 +11,4 @@
 * [[Jail Time]]
 * [[Jail Version]]
 * [[Jail Check]]
+* [[Jail Clear]]
