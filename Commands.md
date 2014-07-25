@@ -11,3 +11,11 @@ When reading the usage of a command, the syntax used is:
 * [[/jail version|jail-version]] - Command for seeing the current version you're on
 * [[/jail check|jail-check]] - Command for checking if someone is jailed
 * [[/jail clear|jail-clear]] - Command for clearing jails
+* [[/jail confirm|jail-confirm]] - Command for confirming certain actions, usually like deletions
+* [[/jail createcell|jail-createcell]] - Command for creating cells.
+* [[/jail create|jail-create]] - Command for creating jails.
+* [[/jail deletecell|jail-deletecell]] - Command for deleting one cell in a jail.
+* [[/jail deletecells|jail-deletecells]] - Command for deleting all the cells in a jail.
+* [[/jail delete|jail-delete]] - Command for deleting a jail.
+* [[/jail listcells|jail-listcells]] - Command for listing all the cells in a jail.
+* [[/jail list|jail-list]] - Command for listing all the jails or listing all the prisoners in a jail.
