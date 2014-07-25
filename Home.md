@@ -25,8 +25,3 @@ Jail 3.0 is a complete rewrite of the plugin with the purpose of making it more 
 * Resisting arrest when using [[jail sticks|jail stick]]
 * Set player's gamemode to a special one while in jail
 * Scoreboard configurable
-
-## Quick Links
-* [[Configuration Explanation|Config]]
-* `/jail` - [[Jail Command|Jail-Command]]
-* `/jail time` - [[Jail Time|Jail-Time]]
