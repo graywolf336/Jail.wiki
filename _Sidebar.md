@@ -7,6 +7,7 @@
 ***
 
 ### [[Commands]]
-* [[Jail Command|Jail-Command]]
-* [[Jail Time|Jail-Time]]
-* [[Jail Version|Jail-Version]]
+* [[Jail Command]]
+* [[Jail Time]]
+* [[Jail Version]]
+* [[Jail Check]]
