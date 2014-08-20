@@ -4,8 +4,6 @@
 * [[API|api]]
 * [[Configuration|Config]]
 
-***
-
 ### [[Commands]]
 * [[Jail Command]]
 * [[Jail Time]]
