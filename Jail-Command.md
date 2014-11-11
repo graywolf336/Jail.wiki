@@ -4,13 +4,14 @@
 * Needs a player: ``false``
 * Command: ``/jail``, ``/j``
 * Permission needed: ``jail.command.jail``
-* Usage: ``/jail [name] (-t time) (-j JailName) (-c CellName) (-m Muted) (-r A reason for jailing)``
+* Usage: ``/jail [name] (-t time) (-j JailName) (-c CellName) (-a Any cell) (-m Muted) (-r A reason for jailing)``
 
 ## Arguments
 * ``name``: The player's name being jailing.
 * ``-t``: The time in minutes for how long the player will be jailed.
 * ``-j``: The name of the jail.
 * ``-c``: The name of the cell to send them to.
+* ``-a``: The player should be jailed in the first available cell found.
 * ``-m``: If included, makes the player muted.
 * ``-r``: The reason for jailing a player. This no longer needs quotes for a longer reason.
 
@@ -26,3 +27,8 @@ This command will jail the player graywolf336 for 30 minutes in the jail named c
 ``/jail kazeen -t 30d -j leavenworth -m -r Griefing other people's property``
 
 This command will jail the player kazeen for 30 days in the jail named leavenworth with the reason of "Griefing other people's property" and will be muted while doing their time.
+
+### Third Example
+``/jail Notch -t 12h -j cloud -amr For being a 1x1 towers guy``
+
+This command will jail the player Notch for 30 minutes in the jail named cloud and put him in the first empty cell found with a reason of "For being a 1x1 towers guy" and will be muted while he serves his time.
