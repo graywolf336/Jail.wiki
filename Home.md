@@ -6,9 +6,9 @@ Jail 3.0 is a complete rewrite of the plugin with the purpose of making it more 
 * [[Guards|guards]] which kill, or attempt to, player trying to escape
 * [[Handcuffing|handcuff]] players
 * [[Jail Pay|jail-pay]] for paying your way out of jail
+* Jails which contains [[cells|jail-cells]]
 * Jailing Offline and Online players
 * Jailing via items, aka [[jail stick]]
-* Jailing for basic swearing/word filters
 * Multiple World support
 * Record keeping
 * UUID support
