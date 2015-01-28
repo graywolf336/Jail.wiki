@@ -17,3 +17,6 @@ The Jail plugin now fires events when certain things happen, the following are t
 * [PrisonerReleasedEvent](http://ci.graywolf336.com/job/Jail/javadoc/com/graywolf336/jail/events/PrisonerReleasedEvent.html)
 * [PrisonerTimeChangeEvent](http://ci.graywolf336.com/job/Jail/javadoc/com/graywolf336/jail/events/PrisonerTimeChangeEvent.html) - warning: this is async
 * [PrisonerTransferredEvent](http://ci.graywolf336.com/job/Jail/javadoc/com/graywolf336/jail/events/PrisonerTransferredEvent.html)
+
+## maven repo
+The url to the maven repo which Jail is hosted at is: http://repo.graywolf336.com/
