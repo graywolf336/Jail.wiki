@@ -20,3 +20,4 @@ When reading the usage of a command, the syntax used is:
 * [[/jail listcells|jail-listcells]] - Command for listing all the cells in a jail.
 * [[/jail list|jail-list]] - Command for listing all the jails or listing all the prisoners in a jail.
 * [[/jail stick|Jail-Stick]] - Command for toggling the usage of jail sticks
+* [[/jail vote|jail-vote]] - Command for voting to get someone jailed.
