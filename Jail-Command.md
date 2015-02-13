@@ -11,6 +11,7 @@
 * ``-t``: The time in minutes for how long the player will be jailed.
 * ``-j``: The name of the jail.
 * ``-c``: The name of the cell to send them to.
+* ``-i``: If included, makes the player jailed forever (infinite time) no matter what was provided to the time.
 * ``-a``: The player should be jailed in the first available cell found.
 * ``-m``: If included, makes the player muted.
 * ``-r``: The reason for jailing a player. This no longer needs quotes for a longer reason.
@@ -32,3 +33,8 @@ This command will jail the player kazeen for 30 days in the jail named leavenwor
 ``/jail Notch -t 12h -j cloud -amr For being a 1x1 towers guy``
 
 This command will jail the player Notch for 30 minutes in the jail named cloud and put him in the first empty cell found with a reason of "For being a 1x1 towers guy" and will be muted while he serves his time.
+
+### Fourth Example
+``/jail _jeb -j cloud -iamr For always changing the color of my sheep!``
+
+This command will jail the player _jeb forever in the jail named cloud and put him in the first empty cell found with a reason of "For always changing the color of my sheep!" and will be muted while he serves his time.
