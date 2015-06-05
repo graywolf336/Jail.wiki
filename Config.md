@@ -1,5 +1,5 @@
 ## Overview
-The configuration has changed drastically in Jail 3.0, if it doesn't automatically convert your config from 2.x please report that. But if you want to start a fresh and configure it yourself here is the information, the default config is located [here](https://gist.github.com/graywolf336/7829032).
+The configuration has changed drastically in Jail 3.0, if it doesn't automatically convert your config from 2.x please report that. But if you want to start a fresh and configure it yourself here is the information, the default config is located [here](https://github.com/graywolf336/Jail/blob/master/src/main/resources/config.yml).
 
 ## system *section*
 * `system.configVersion: 3` don't change this, bad things will happen
